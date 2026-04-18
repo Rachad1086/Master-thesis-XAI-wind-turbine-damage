@@ -1,1 +1,1 @@
-# Master-thesis-XAI-wind-turbine-damage
+# Master thesis - XAI wind turbine damage
